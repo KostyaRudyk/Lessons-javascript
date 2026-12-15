@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(145deg, #123c68, #050d1c);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 100%;
+    max-width: 460px;
+    padding: 30px;
+    border: 1px solid #294b70;
+    border-radius: 12px;
+    background-color: #142b47;
+    box-shadow: 0 20px 60px #050b15;
+}
+
+.brand {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #55dce2;
+    font-weight: bold;
+}
+
+h1 {
+    margin: 15px 0 5px;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #afc3da;
+    margin: 0 0 25px;
+    font-size: 14px;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #496989;
+    border-radius: 8px;
+    background-color: #0b1d33;
+    color: white;
+}
+
+input::placeholder {
+    color: #8298b0;
+}
+
+input.invalid {
+    border: 1px solid #ff4444;
+}
+
+input.valid {
+    border: 1px solid #55dfbd;
+}
+
+input[type="checkbox"].invalid {
+    outline: 2px solid red;
+}
+
+.hint {
+    display: block;
+    margin-top: 6px;
+    color: #8faac5;
+    font-size: 11px;
+}
+
+.error {
+    display: block;
+    color: #ff7777;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.submit {
+    width: 100%;
+    padding: 14px;
+    border: 0;
+    border-radius: 8px;
+    background: #55dce2;
+    color: #071b30;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: #36b9c5;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 13px;
+}

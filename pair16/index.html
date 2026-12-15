@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NMT Point - Реєстрація</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<main class="card">
+    <p class="brand">NMT POINT</p>
+    <h1>Підготовка до НМТ</h1>
+    <p class="subtitle">Залиш заявку та почни готуватися до іспитів разом з нами!</p>
+
+    <form id="nmt-form" novalidate>
+        <div class="field">
+            <label for="username">Твоє ім'я</label>
+            <input id="username" type="text" placeholder="Наприклад, Андрій">
+            <small id="username-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" type="email" placeholder="andrii@example.com">
+            <small id="email-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="subject">Предмет для підготовки</label>
+            <input id="subject" type="text" placeholder="Наприклад, Математика">
+            <small id="subject-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="code">Код заявки</label>
+            <input id="code" type="text" placeholder="NP14">
+            <small class="hint">Приклад коду: NP14</small>
+            <small id="code-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label class="terms">
+                <input id="terms" type="checkbox">
+                Погоджуюся з умовами навчання
+            </label>
+            <small id="terms-error" class="error"></small>
+        </div>
+
+        <button class="submit" type="submit">Записатися на курси</button>
+        <p id="result"></p>
+    </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
